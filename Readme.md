@@ -1,1 +1,2 @@
-Coba aja
+## Coba begini 
+Ini pertemuan pertama di Binus waktu FYP
