@@ -1,3 +1,3 @@
-## Coba begini 
-Ini pertemuan pertama di Binus waktu FYP
-check
+# repo-binus-cs
+Repo kelas pertama saat FYP bersama pak Reno.
+Tambah ini buat commit
