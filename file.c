@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main(void) {
-    printf("test");
-    printf("Perkenalkan saya Alfat dari PPTI 27");
+    printf("Perkenalkan saya Alfat dari PPTI programming language yang saya sukai adalah Python !");
+    printf("HURRAAA");
     return 0;
 }
